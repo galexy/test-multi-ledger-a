@@ -1,0 +1,28 @@
+{
+  "repo_id": "repo_019d3d04-8d70-77c4-aa89-332b09fe1f9e",
+  "type": "git",
+  "init_at": "2026-03-30T04:33:22Z",
+  "init_by_email": "ajit+20260209a@sageox.ai",
+  "init_by_name": "Ajit Banerjee",
+  "repo_salt": "6dd067d512e1a96fb42d942db26efb7eb242f682",
+  "endpoint": "https://test.sageox.ai",
+  "fingerprint": {
+    "first_commit": "6dd067d512e1a96fb42d942db26efb7eb242f682",
+    "monthly_checkpoints": {
+      "2026-03": "6dd067d512e1a96fb42d942db26efb7eb242f682"
+    },
+    "ancestry_samples": [
+      "6dd067d512e1a96fb42d942db26efb7eb242f682"
+    ],
+    "remote_hashes": [
+      "sha256:b7498fb58ea24a3e542b4958326692eaeacd52a59a06f4fef1983e734e47f00f"
+    ]
+  },
+  "team_urls": {
+    "Internal Engineering Team": "https://git.test.sageox.ai/sageox-team_vibl8z7ydv/team-context.git",
+    "Walk on 20260209a": "https://git.test.sageox.ai/sageox-team_c4oftcprlv/team-context.git"
+  },
+  "urls_cached_at": "2026-03-30T04:33:23Z",
+  "version": "0.5.1",
+  "updated_at": "2026-03-30T04:33:23Z"
+}
